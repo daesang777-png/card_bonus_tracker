@@ -290,7 +290,7 @@
 
   <script>
     (function () {
-      const STORAGE_KEY = 'card_bonus_tracker_v1';
+      const STORAGE_KEY = 'card_bonus_tracker_v2';
       const ISSUERS = ['신한카드', '삼성카드', '현대카드', 'KB국민카드', '롯데카드', '하나카드', '우리카드', 'NH농협카드', 'BC카드'];
       const CHANNELS = ['토스', '네이버페이', '뱅크샐러드', '카카오페이', '카드사 직접', '핀크'];
 
@@ -350,83 +350,78 @@
       }
 
       function buildSampleCards() {
-        const now = new Date();
-        const shift = (months) => {
-          const d = new Date(now.getFullYear(), now.getMonth() + months, Math.min(now.getDate(), 28));
-          return toISODate(d);
-        };
         return [
           {
-            id: 'sample-1',
-            isSample: true,
-            issuer: '삼성카드',
-            name: 'taptap O',
-            issuedDate: shift(-7),
-            annualFee: 10000,
-            targetSpend: 150000,
-            currentSpend: 150000,
-            bonusAmount: 130000,
-            bonusDate: shift(-4),
+            id: 'user-hyundai-2611',
+            isSample: false,
+            issuer: '현대카드',
+            name: '신규 발급 카드',
+            issuedDate: '2026-11-01',
+            annualFee: 0,
+            targetSpend: 0,
+            currentSpend: 0,
+            bonusAmount: 0,
+            bonusDate: '',
+            bonusReceived: false,
+            holdMonths: 7,
+            canceledDate: '',
+            cooldownMonths: 12,
+            channel: '',
+            memo: '6개월 이후 해지 (27.06 이후 해지) / 추가 이벤트 12개월 이후 (26.11 신규가입)'
+          },
+          {
+            id: 'user-kb-2511',
+            isSample: false,
+            issuer: 'KB국민카드',
+            name: '신규 발급 카드',
+            issuedDate: '2025-11-01',
+            annualFee: 0,
+            targetSpend: 0,
+            currentSpend: 0,
+            bonusAmount: 0,
+            bonusDate: '2026-01-01',
             bonusReceived: true,
-            holdMonths: 6,
+            holdMonths: 12,
             canceledDate: '',
             cooldownMonths: 6,
-            channel: '토스',
-            memo: '직전 6개월 무실적 조건 충족. 해지 가능일 도래!'
+            channel: '',
+            memo: '1년 이후 해지 (26.11 이후 해지) / 25.11 신규가입 / 26.01 캐시백 입금 완료'
           },
           {
-            id: 'sample-2',
-            isSample: true,
-            issuer: '현대카드',
-            name: 'ZERO Edition3',
-            issuedDate: shift(-13),
-            annualFee: 15000,
-            targetSpend: 100000,
-            currentSpend: 124000,
-            bonusAmount: 100000,
-            bonusDate: shift(-10),
-            bonusReceived: true,
-            holdMonths: 6,
-            canceledDate: shift(-7),
-            cooldownMonths: 6,
-            channel: '네이버페이',
-            memo: '해지 후 6개월 경과 → 재신청 이벤트 참여 가능'
-          },
-          {
-            id: 'sample-3',
-            isSample: true,
-            issuer: '신한카드',
-            name: 'Mr.Life',
-            issuedDate: shift(-1),
-            annualFee: 15000,
-            targetSpend: 200000,
-            currentSpend: 130000,
-            bonusAmount: 150000,
-            bonusDate: shift(1),
+            id: 'user-samsung-2508',
+            isSample: false,
+            issuer: '삼성카드',
+            name: '해지 완료 카드',
+            issuedDate: '2025-02-01',
+            annualFee: 0,
+            targetSpend: 0,
+            currentSpend: 0,
+            bonusAmount: 0,
+            bonusDate: '',
             bonusReceived: false,
             holdMonths: 6,
-            canceledDate: '',
-            cooldownMonths: 6,
-            channel: '뱅크샐러드',
-            memo: '아파트관리비·상품권 제외, 실사용 7만원 남음'
+            canceledDate: '2025-08-01',
+            cooldownMonths: 41,
+            channel: '',
+            memo: '2025.08 해지 / 29.01 신규가입 가능 (발급일·지원금 금액은 필요 시 수정)'
           },
           {
-            id: 'sample-4',
-            isSample: true,
-            issuer: 'KB국민카드',
-            name: 'My WE:SH',
-            issuedDate: shift(-9),
-            annualFee: 15000,
-            targetSpend: 150000,
-            currentSpend: 165000,
-            bonusAmount: 120000,
-            bonusDate: shift(-6),
+            id: 'user-shinhan-2509',
+            isSample: false,
+            issuer: '신한카드',
+            name: '신규 발급 카드',
+            issuedDate: '2025-09-01',
+            annualFee: 0,
+            targetSpend: 0,
+            currentSpend: 0,
+            bonusAmount: 0,
+            bonusDate: '',
             bonusReceived: true,
-            holdMonths: 6,
-            canceledDate: shift(-2),
-            cooldownMonths: 6,
-            channel: '카카오페이',
-            memo: '해지 완료, 쿨타임 4개월 남음'
+            holdMonths: 15,
+            canceledDate: '',
+            cooldownMonths: 36,
+            channel: '',
+            memo: '12개월 이후 해지 (26.12 이후 해지) / 추가 이벤트 36개월 이후 (25.09 신규가입) / 캐시백 입금 완료'
           }
         ];
       }

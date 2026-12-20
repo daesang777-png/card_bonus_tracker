@@ -1,0 +1,20 @@
+{
+  "name": "카드 지원금 트래커",
+  "short_name": "카드 지원금",
+  "description": "신규카드 지원금, 실적 달성률, 해지 가능일·재신청 쿨타임 자동 계산 트래커",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5f8",
+  "theme_color": "#3182f6",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

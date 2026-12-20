@@ -1,4 +1,4 @@
-const CACHE_NAME = 'card-bonus-tracker-v2';
+const CACHE_NAME = 'card-bonus-tracker-v3';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (event) => {
